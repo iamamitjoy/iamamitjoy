@@ -10,7 +10,7 @@ Connect With Me
   <a href="https://x.com/IamAmitJoy" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Amit Paul Joy on X" />
   </a>
-  <a href="https://www.facebook.com/Its.Amit.Joy/" target="_blank">
+  <a href="https://www.facebook.com/IamAmitJoy/" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Amit Paul Joy on Facebook" />
   </a>
   <a href="https://www.instagram.com/iamamitjoy/" target="_blank">
